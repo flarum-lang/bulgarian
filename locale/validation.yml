@@ -16,6 +16,8 @@ validation:
   boolean: ':attribute полето трябва да е true или false.'
   distinct: ':attribute поле има дупликирана стойност.'
   exists: 'Избрания :attribute е невалиден.'
+  file_too_large: ':attribute е твърде голям.'
+  file_upload_failed: ':attribute не успя да се качи.'
   filled: ':attribute поле трябва да има стойност.'
   in: 'Избраният :attribute е невалиден.'
   not_in: 'Избрания :attribute е невалиден.'
