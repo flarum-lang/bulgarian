@@ -2,6 +2,20 @@ CHANGELOG
 =========
 
 
+2.0.6 (2026-12-23)
+------------------
+
+**Added support for new extensions**:
+
+* [`datlechin/flarum-pronouns`](https://github.com/datlechin/flarum-pronouns) (16% complete)
+* [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (100% complete)
+* [`ianm/oauth-amazon`](https://github.com/imorland/flarum-ext-oauth-amazon) (83% complete)
+* [`ianm/oauth-twitch`](https://github.com/imorland/flarum-ext-oauth-twitch) (50% complete)
+
+
+All changes: [2.0.5...2.0.6](https://github.com/flarum-lang/bulgarian/compare/2.0.5...2.0.6).
+
+
 2.0.5 (2026-12-12)
 ------------------
 
